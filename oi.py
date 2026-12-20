@@ -1,4 +1,14 @@
 from bcb import sgs
-from functions import matematica
+from functions import matematica, utilities
 
-matematica.juros_sobre_juros(taxa=0.1, tempo=12)
+montante = utilities.ler_valor("Valor montante: ")
+
+capital = utilities.ler_valor("Valor capital: ")
+
+taxa = utilities.ler_valor("Valor taxa: ")
+
+tempo = utilities.ler_valor("Quantidade meses: ")
+
+print(montante)
+
+matematica.juros_sobre_juros(montante=montante, capital=capital, taxa=taxa, tempo=tempo)
